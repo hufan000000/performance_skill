@@ -1,0 +1,18 @@
+{
+  "name": "heterogeneous-optimize",
+  "version": "0.7.0",
+  "description": "Evidence-driven Linux performance optimization with x86-64 CPU, NVIDIA CUDA, AMD ROCm/HIP, and device-specific operator templates.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Heterogeneous Performance Optimization",
+    "shortDescription": "Measure and validate Linux CPU, CUDA, and ROCm optimizations",
+    "defaultPrompt": [
+      "Analyze this Linux x86-64 workload, establish a baseline, and validate an optimization.",
+      "Evaluate heterogeneous offload, including transfer and synchronization costs."
+    ]
+  },
+  "author": {
+    "name": "hufan000000"
+  },
+  "repository": "https://github.com/hufan000000/performance_skill"
+}

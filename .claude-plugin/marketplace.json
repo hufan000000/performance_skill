@@ -1,0 +1,14 @@
+{
+  "name": "heterogeneous-optimize-marketplace",
+  "owner": {
+    "name": "hufan000000"
+  },
+  "description": "Evidence-driven CPU and GPU optimization skills.",
+  "plugins": [
+    {
+      "name": "heterogeneous-optimize",
+      "source": "./",
+      "description": "Measure, diagnose, and validate Linux CPU and GPU optimizations."
+    }
+  ]
+}

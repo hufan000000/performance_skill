@@ -1,0 +1,4 @@
+interface:
+  display_name: "Heterogeneous Performance Optimization"
+  short_description: "Measure and optimize CPU, CUDA, and ROCm workloads"
+  default_prompt: "Use $heterogeneous-optimize to baseline this workload, identify its bottleneck, and validate an optimization."

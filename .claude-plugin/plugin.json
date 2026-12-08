@@ -1,0 +1,9 @@
+{
+  "name": "heterogeneous-optimize",
+  "version": "0.7.0",
+  "description": "Evidence-driven Linux performance optimization with x86-64 CPU, NVIDIA CUDA, AMD ROCm/HIP, and device-specific operator templates.",
+  "author": {
+    "name": "hufan000000"
+  },
+  "repository": "https://github.com/hufan000000/performance_skill"
+}
