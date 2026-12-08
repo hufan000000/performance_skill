@@ -18,6 +18,7 @@ Identify the execution environment, deployment device, language, and build syste
 - Multiple devices or offload evaluation: also read [references/heterogeneous.md](references/heterogeneous.md).
 - Estimating optimization value, diagnosing a flat profile, creating/reviewing benchmarks, or interpreting nanosecond/tail-latency results: read [references/measurement.md](references/measurement.md).
 - Other devices/runtimes without a guide: analyze dataflow and potential benefits, but state implementation and measurement gaps. Check version-matched official documentation for device commands/APIs rather than importing another backend's assumptions.
+- Compacting flags, small metadata fields, or bitmaps: read [references/compact-fields.md](references/compact-fields.md), including the concurrency and external-layout gates.
 - Adding device support: follow [references/add-device.md](references/add-device.md) and update this routing.
 
 Load only references relevant to the task. For client-specific entry points, see [references/agent-interfaces.md](references/agent-interfaces.md).

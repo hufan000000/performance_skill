@@ -39,6 +39,10 @@ Material without verified full content is a research pointer, not evidence of sp
 - [LLVM XRay](https://llvm.org/docs/XRay.html): instrumentation, runtime, and coverage controls; check installed support and do not call disabled tracing zero-overhead.
 - [GCC Function Attributes](https://gcc.gnu.org/onlinedocs/gcc/Common-Function-Attributes.html): consult the installed compiler version; attributes do not guarantee final layout/inlining.
 
+## Compact representation review
+
+[compact-fields.md](compact-fields.md) covers conditional bit-field, narrow-field, and bitmap experiments. C++ working-draft bit-field layout, memory-location, and data-race rules were checked on 2026-12-08. Candidate selection and CPU/GPU tradeoffs are synthesis, not measured performance claims. No user-provided 45% result was reproduced, and no bulk boolean rewrite is authorized by this guidance.
+
 ## Manual and GPU references
 
 - [agner-review.md](agner-review.md): supplied 2026 English manual matched the author's checksum; adoption/corrections are scoped to reviewed chapters.

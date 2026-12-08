@@ -19,3 +19,7 @@ The repository contains a native Codex marketplace and a Claude-compatible marke
 - CPU/GPU optimization results: no new hardware measurements are claimed by this release.
 
 A public GitHub repository is a distribution source, not automatic publication to the universal Plugins Directory. Marketplace import and plugin installation are distinct steps. Client version, workspace policy, permissions, and activation can affect availability.
+
+## Version 0.8.0 update
+
+Added compact-field guidance and synchronized both plugin versions. Packaging checks apply to this revision. The native installation results above describe version 0.7.0; they do not prove activation of version 0.8.0.

@@ -1,6 +1,6 @@
 # Heterogeneous Performance Optimization
 
-Version 0.7.0. An English, skills-only plugin for Claude Code and Codex. Both clients share one workflow: measure, locate the bottleneck, change one thing, validate, then keep or revert.
+Version 0.8.0. An English, skills-only plugin for Claude Code and Codex. Both clients share one workflow: measure, locate the bottleneck, change one thing, validate, then keep or revert.
 
 The guides cover Linux x86-64 CPUs, NVIDIA CUDA, and AMD ROCm/HIP. GPU guidance has been checked against official documentation; it has not been validated on GPU hardware. This plugin uses the host agent's editing and execution tools and does not include an MCP server, device driver, or execution backend.
 
@@ -172,6 +172,7 @@ See [client interfaces](skills/heterogeneous-optimize/references/agent-interface
 | `references/gpu-measurement.md` | GPU timing, bottlenecks, and correctness |
 | `references/cuda-scheduling.md` | Submission, queues, and concurrency diagnosis |
 | `references/attention-pipeline.md` | Softmax/attention pipelines and state invariants |
+| `references/compact-fields.md` | Bit-fields, narrow metadata, bitmaps, and concurrency/layout gates |
 | `references/operator-families.md` | Elementwise, reduction, norm, and attention skeletons |
 | `references/operator-templates.md` | Contract matching, bounded parameters, and validation evidence |
 | `assets/templates/index.json` | Device/operator template registry |
@@ -190,5 +191,7 @@ Templates match device, operator family, semantics, dtype, shape, layout, aliasi
 - 0.6.0: translated all distributed skill documentation and metadata into English; added Claude Code entry metadata alongside the Codex entry point.
 
 - 0.7.0: distilled Abseil Performance Hints into cost screening, flat-profile diagnosis, bulk/workspace contracts, observability checks, and code-size rules. Historical constants and example gains are not defaults; no article implementations are bundled.
+
+- 0.8.0: added conditional compact-field/bitmap guidance, candidate screening, concurrency and ABI gates, and CPU/GPU validation requirements. No blanket bool rewrite or speedup claim.
 
 Only original workflow guidance and source references are distributed. The source manuals and full transcripts are not bundled. Hardware performance claims require measurements on the target device.
